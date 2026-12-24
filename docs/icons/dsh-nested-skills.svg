@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Nested skills">
+  <defs>
+    <linearGradient id="nested-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#0b3440"/>
+      <stop offset="1" stop-color="#071c2a"/>
+    </linearGradient>
+    <linearGradient id="nested-line" x1="17" y1="20" x2="45" y2="48" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#34d399"/>
+      <stop offset="1" stop-color="#38bdf8"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#nested-bg)"/>
+  <path d="M20 22v22m0-16h13a5 5 0 0 1 5 5v5m-18 7h18" fill="none" stroke="url(#nested-line)" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round"/>
+  <rect x="13" y="10" width="14" height="12" rx="4" fill="url(#nested-line)"/>
+  <path d="M17.5 16h5" stroke="#06202b" stroke-width="2" stroke-linecap="round"/>
+  <rect x="39" y="24" width="14" height="12" rx="4" fill="#f0fdfa"/>
+  <path d="M43 28.5h6m-6 3h4" stroke="#0e7490" stroke-width="1.8" stroke-linecap="round"/>
+  <rect x="39" y="40" width="14" height="12" rx="4" fill="#ccfbf1" opacity=".9"/>
+  <path d="M43 46.5 45.2 49l4.2-5" fill="none" stroke="#0f766e" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

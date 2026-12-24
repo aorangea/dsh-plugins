@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Session manager">
+  <defs>
+    <linearGradient id="session-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#312e81"/>
+      <stop offset="1" stop-color="#0f172a"/>
+    </linearGradient>
+    <linearGradient id="session-bubble" x1="11" y1="12" x2="44" y2="39" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#60a5fa"/>
+      <stop offset="1" stop-color="#8b5cf6"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#session-bg)"/>
+  <path d="M10 20a6 6 0 0 1 6-6h22a6 6 0 0 1 6 6v10a6 6 0 0 1-6 6H25l-8 6v-6h-1a6 6 0 0 1-6-6z" fill="url(#session-bubble)"/>
+  <path d="M18 21h17M18 26h11" fill="none" stroke="#fff" stroke-width="2.6" stroke-linecap="round"/>
+  <circle cx="47" cy="20" r="6" fill="#fbbf24" stroke="#1e1b4b" stroke-width="2"/>
+  <path d="M23 38h19a6 6 0 0 1 6 6v4a6 6 0 0 1-6 6H23a6 6 0 0 1-6-6v-4a6 6 0 0 1 6-6z" fill="#f8fafc"/>
+  <path d="M22 46h11" stroke="#64748b" stroke-width="2.6" stroke-linecap="round"/>
+  <path d="m37 46 2.2 2.2L43 44" fill="none" stroke="#7c3aed" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

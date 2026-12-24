@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Sound and taskbar alerts">
+  <defs>
+    <linearGradient id="sound-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#fb923c"/>
+      <stop offset="1" stop-color="#e11d48"/>
+    </linearGradient>
+    <linearGradient id="sound-bg-deep" x1="8" y1="6" x2="48" y2="58" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#2a1a24"/>
+      <stop offset="1" stop-color="#160e1a"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#sound-bg-deep)"/>
+  <path d="M14 25h8a2 2 0 0 0 1.5-.7L32 16.5a1.5 1.5 0 0 1 2.6 1V46.5a1.5 1.5 0 0 1-2.6 1l-8.5-7.8a2 2 0 0 0-1.5-.7h-8a2 2 0 0 1-2-2V27a2 2 0 0 1 2-2z" fill="#fff7ed"/>
+  <path d="M42 24.5a11 11 0 0 1 0 15M46.5 20a17.5 17.5 0 0 1 0 24" fill="none" stroke="url(#sound-bg)" stroke-width="3.6" stroke-linecap="round"/>
+  <path d="m45.5 9.5 1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z" fill="#fde68a"/>
+</svg>

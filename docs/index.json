@@ -1,0 +1,412 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Aorangea's DSH Plugins",
+    "zh": "Aorangea 的 DSH 插件"
+  },
+  "description": {
+    "en": "Independent plugins for DeepSeek Harness: approval guardrails, proxy and model maintenance, nested skills, session management, and desktop alerts.",
+    "zh": "Aorangea 为 DeepSeek Harness 编写的独立插件：审批校验、代理与模型维护、嵌套技能、会话管理以及桌面提醒。"
+  },
+  "metadata": {
+    "categories": {
+      "safety": {
+        "title": {
+          "en": "Safety & approvals",
+          "zh": "安全与审批"
+        }
+      },
+      "operations": {
+        "title": {
+          "en": "Runtime & connections",
+          "zh": "运行与连接"
+        }
+      },
+      "productivity": {
+        "title": {
+          "en": "Productivity & desktop",
+          "zh": "效率与桌面"
+        }
+      }
+    },
+    "labels": {
+      "approval": {
+        "title": {
+          "en": "Approvals",
+          "zh": "审批"
+        }
+      },
+      "chinese": {
+        "title": {
+          "en": "Chinese",
+          "zh": "中文"
+        }
+      },
+      "guardrails": {
+        "title": {
+          "en": "Guardrails",
+          "zh": "校验护栏"
+        }
+      },
+      "windows": {
+        "title": {
+          "en": "Windows",
+          "zh": "Windows"
+        }
+      },
+      "proxy": {
+        "title": {
+          "en": "Proxy",
+          "zh": "代理"
+        }
+      },
+      "models": {
+        "title": {
+          "en": "Models",
+          "zh": "模型"
+        }
+      },
+      "skills": {
+        "title": {
+          "en": "Skills",
+          "zh": "技能"
+        }
+      },
+      "sessions": {
+        "title": {
+          "en": "Sessions",
+          "zh": "会话"
+        }
+      },
+      "export": {
+        "title": {
+          "en": "Export",
+          "zh": "导出"
+        }
+      },
+      "desktop": {
+        "title": {
+          "en": "Desktop",
+          "zh": "桌面"
+        }
+      },
+      "sound": {
+        "title": {
+          "en": "Sound",
+          "zh": "音效"
+        }
+      },
+      "notifications": {
+        "title": {
+          "en": "Notifications",
+          "zh": "通知"
+        }
+      }
+    }
+  },
+  "plugins": [
+    {
+      "name": "dsh-approval-zh-gate",
+      "title": {
+        "en": "Approval Chinese Gate",
+        "zh": "审批中文校验"
+      },
+      "description": {
+        "en": "Injects the Chinese-language approval rule and rejects approval, escalation, or question text that contains no Han characters.",
+        "zh": "注入授权询问的中文硬规则，并拒绝不含汉字或内容为空的审批理由、提权说明和提问文本。"
+      },
+      "icon": "icons/dsh-approval-zh-gate.svg",
+      "author": "aorangea",
+      "homepage": "https://github.com/aorangea/dsh-approval-zh-gate#readme",
+      "repository": {
+        "url": "https://github.com/aorangea/dsh-approval-zh-gate"
+      },
+      "metadata": {
+        "category": "safety",
+        "keywords": [
+          "approval",
+          "justification",
+          "sandbox",
+          "question",
+          "chinese",
+          "locale",
+          "审批",
+          "授权",
+          "中文",
+          "校验"
+        ],
+        "labels": [
+          "approval",
+          "chinese",
+          "guardrails"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.1.0",
+          "publishTimestamp": 1798124999,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/aorangea/dsh-approval-zh-gate.git",
+            "commit": "41781195579a1ca53bb03fc45b3c95fc4d8c37bb"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-clash-guard",
+      "title": {
+        "en": "Clash Guard",
+        "zh": "Clash 代理守护"
+      },
+      "description": {
+        "en": "Keeps Clash Verge's local mixed proxy port available while Windows DSH is running and only manages the Clash instance it launched.",
+        "zh": "在 Windows 上的 DSH 运行期间守护 Clash Verge 的本地混合代理端口，并在退出时只关闭自己启动的实例。"
+      },
+      "icon": "icons/dsh-clash-guard.svg",
+      "author": "aorangea",
+      "homepage": "https://github.com/aorangea/dsh-clash-guard#readme",
+      "repository": {
+        "url": "https://github.com/aorangea/dsh-clash-guard"
+      },
+      "metadata": {
+        "category": "operations",
+        "keywords": [
+          "clash",
+          "verge",
+          "mihomo",
+          "proxy",
+          "port",
+          "watchdog",
+          "代理",
+          "端口",
+          "守护"
+        ],
+        "labels": [
+          "windows",
+          "proxy",
+          "guardrails"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798124999,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/aorangea/dsh-clash-guard.git",
+            "commit": "ccc79d055313183aebd542fd2fe1574832914067"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-model-sync",
+      "title": {
+        "en": "Model Catalog Sync",
+        "zh": "模型清单同步"
+      },
+      "description": {
+        "en": "Refreshes the opencode and opencode-go model catalog in the active DSH profile at startup, with file locking, backups, and a timeout.",
+        "zh": "在 DSH 启动时同步 opencode 与 opencode-go 的最新模型清单到当前 profile，带文件锁、自动备份与超时保护。"
+      },
+      "icon": "icons/dsh-model-sync.svg",
+      "author": "aorangea",
+      "homepage": "https://github.com/aorangea/dsh-model-sync#readme",
+      "repository": {
+        "url": "https://github.com/aorangea/dsh-model-sync"
+      },
+      "metadata": {
+        "category": "operations",
+        "keywords": [
+          "model",
+          "sync",
+          "opencode",
+          "catalog",
+          "provider",
+          "模型",
+          "同步",
+          "清单"
+        ],
+        "labels": [
+          "models"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798124999,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/aorangea/dsh-model-sync.git",
+            "commit": "6681de23528e670a0a63408c1a17eeaefc8bb2dc"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-nested-skills",
+      "title": {
+        "en": "Nested Skills",
+        "zh": "嵌套技能加载"
+      },
+      "description": {
+        "en": "Makes nested SKILL.md folders below DSH skill roots discoverable through a host skill provider without duplicating top-level skills.",
+        "zh": "通过独立的 host 技能提供方递归发现技能根目录下的嵌套 SKILL.md，同时避免与第一层技能重复。"
+      },
+      "icon": "icons/dsh-nested-skills.svg",
+      "author": "aorangea",
+      "homepage": "https://github.com/aorangea/dsh-nested-skills#readme",
+      "repository": {
+        "url": "https://github.com/aorangea/dsh-nested-skills"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "skill",
+          "nested",
+          "recursive",
+          "frontmatter",
+          "skills",
+          "技能",
+          "嵌套",
+          "递归"
+        ],
+        "labels": [
+          "skills"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1798124987,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/aorangea/dsh-nested-skills.git",
+            "commit": "0bda10eff163dd8afd8f9d04d7da291c321eafd1"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-session-manager",
+      "title": {
+        "en": "Session Manager",
+        "zh": "会话管理"
+      },
+      "description": {
+        "en": "Deletes or exports sessions in DeepSeek's portable format, shows only running sessions on demand, cleans up workspace sessions, and flashes pending titles.",
+        "zh": "在侧栏删除或导出 DeepSeek 格式会话，一键只显示运行中会话，删除工作区时级联清理会话，并为待处理会话闪烁提醒。"
+      },
+      "icon": "icons/dsh-session-manager.svg",
+      "author": "aorangea",
+      "homepage": "https://github.com/aorangea/dsh-session-manager#readme",
+      "repository": {
+        "url": "https://github.com/aorangea/dsh-session-manager"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "session",
+          "delete",
+          "export",
+          "import",
+          "workspace",
+          "running",
+          "migrate",
+          "会话",
+          "删除",
+          "导出",
+          "导入",
+          "工作区",
+          "迁移"
+        ],
+        "labels": [
+          "sessions",
+          "export",
+          "desktop"
+        ]
+      },
+      "versions": [
+        {
+          "version": "1.1.0",
+          "publishTimestamp": 1798124999,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/aorangea/dsh-session-manager.git",
+            "commit": "57d5d84b47a09f863b082dd6640e4f2dea7211bc"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        }
+      ]
+    },
+    {
+      "name": "dsh-sound-notifications",
+      "title": {
+        "en": "Sound & Taskbar Alerts",
+        "zh": "音效与任务栏提醒"
+      },
+      "description": {
+        "en": "Chimes for completion, questions, and approvals with a custom sound library, preference controls, volume, and a flashing Windows taskbar alert.",
+        "zh": "为任务完成、助手提问和等待授权播放自定义或内置音效，提供音量与音效库设置，并可在 Windows 任务栏闪烁提醒。"
+      },
+      "icon": "icons/dsh-sound-notifications.svg",
+      "author": "aorangea",
+      "homepage": "https://github.com/aorangea/dsh-sound-notifications#readme",
+      "repository": {
+        "url": "https://github.com/aorangea/dsh-sound-notifications"
+      },
+      "metadata": {
+        "category": "productivity",
+        "keywords": [
+          "sound",
+          "audio",
+          "notification",
+          "taskbar",
+          "flash",
+          "approval",
+          "completion",
+          "音效",
+          "通知",
+          "任务栏",
+          "闪烁",
+          "提醒"
+        ],
+        "labels": [
+          "sound",
+          "notifications",
+          "windows",
+          "desktop"
+        ]
+      },
+      "versions": [
+        {
+          "version": "0.5.1",
+          "publishTimestamp": 1798124999,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/aorangea/dsh-sound-notifications.git",
+            "commit": "55aaaa8822e0c5c395398eaf3644b1912465c1e6"
+          },
+          "engines": {
+            "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
+          }
+        }
+      ]
+    }
+  ]
+}

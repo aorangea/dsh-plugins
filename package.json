@@ -1,0 +1,16 @@
+{
+  "name": "aorangea-dsh-plugin-index",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Git-backed catalog source and GitHub Pages index for Aorangea's DSH plugins.",
+  "type": "module",
+  "scripts": {
+    "build": "node scripts/build-index.mjs",
+    "verify": "node scripts/validate-index.mjs",
+    "check": "npm run verify"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  },
+  "license": "MIT"
+}
