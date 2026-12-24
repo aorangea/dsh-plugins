@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Aorangea's DSH Plugins</title>
+  <style>
+    :root { color-scheme: dark; --bg: #0b1020; --card: #141b2f; --line: #29334f; --text: #f3f6ff; --muted: #a8b4d0; --accent: #78e3ce; --accent2: #9ca8ff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; color: var(--text); background: radial-gradient(1100px 500px at 12% -10%, #263568 0, transparent 65%), var(--bg); font-family: ui-sans-serif, system-ui, -apple-system, "Segoe UI", "Microsoft YaHei", sans-serif; line-height: 1.6; }
+    main { width: min(1080px, calc(100% - 36px)); margin: 0 auto; padding: 64px 0 80px; }
+    .eyebrow { color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 8px 0 12px; font-size: clamp(30px, 5vw, 54px); line-height: 1.12; letter-spacing: -.03em; }
+    .lead { max-width: 720px; margin: 0; color: var(--muted); font-size: 17px; }
+    .subscribe { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin: 26px 0 42px; padding: 14px; border: 1px solid var(--line); border-radius: 14px; background: rgba(20, 27, 47, .8); }
+    .url { flex: 1 1 320px; min-width: 0; padding: 8px 10px; color: #cfe1ff; font: 13px ui-monospace, SFMono-Regular, Consolas, monospace; overflow-wrap: anywhere; }
+    button, a.button { border: 1px solid var(--line); border-radius: 9px; padding: 8px 13px; color: var(--text); background: #1e2945; font: inherit; font-size: 13px; text-decoration: none; cursor: pointer; }
+    button:hover, a.button:hover { border-color: var(--accent); color: var(--accent); }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(275px, 1fr)); gap: 16px; }
+    article { padding: 20px; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(155deg, rgba(27, 38, 67, .96), rgba(15, 22, 40, .96)); }
+    .head { display: flex; align-items: center; gap: 12px; }
+    .head img { width: 42px; height: 42px; border-radius: 10px; background: #0b1020; }
+    h2 { margin: 0; font-size: 18px; }
+    .name { margin-top: 2px; color: var(--muted); font: 12px ui-monospace, SFMono-Regular, Consolas, monospace; }
+    .desc { min-height: 76px; margin: 14px 0; color: #cbd5ec; font-size: 14px; }
+    .meta { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 16px; }
+    .pill { padding: 2px 8px; border: 1px solid #364466; border-radius: 999px; color: var(--muted); font-size: 12px; }
+    .links { display: flex; gap: 8px; flex-wrap: wrap; }
+    .empty { padding: 28px; border: 1px dashed var(--line); border-radius: 14px; color: var(--muted); }
+    footer { margin-top: 36px; color: var(--muted); font-size: 13px; }
+    footer a { color: var(--accent2); }
+  </style>
+</head>
+<body>
+  <main>
+    <div class="eyebrow">DeepSeek Harness · Community Plugins</div>
+    <h1 id="title">Aorangea's DSH Plugins</h1>
+    <p class="lead" id="description">Loading the plugin catalog…</p>
+    <div class="subscribe">
+      <span>市场订阅源</span>
+      <span class="url" id="source"></span>
+      <button id="copy" type="button">复制订阅地址</button>
+    </div>
+    <section class="grid" id="plugins" aria-live="polite"></section>
+    <footer>
+      在 DSH 插件市场的「来源 / Sources」中添加以上地址即可浏览与安装。
+      索引数据：<a href="./index.json">index.json</a> · 源码仓库：<a href="https://github.com/aorangea/dsh-plugins">aorangea/dsh-plugins</a>
+    </footer>
+  </main>
+  <script type="module">
+    const zh = /^zh/i.test(navigator.language || '')
+    const pick = (value) => typeof value === 'string' ? value : (value?.[zh ? 'zh' : 'en'] || value?.en || value?.zh || '')
+    const text = (tag, value, className) => {
+      const node = document.createElement(tag)
+      if (className) node.className = className
+      node.textContent = value
+      return node
+    }
+    const source = new URL('./index.json', location.href).href
+    document.getElementById('source').textContent = source
+    document.getElementById('copy').addEventListener('click', async () => {
+      await navigator.clipboard.writeText(source)
+      document.getElementById('copy').textContent = '已复制'
+    })
+    try {
+      const response = await fetch('./index.json', { cache: 'no-store' })
+      if (!response.ok) throw new Error(`HTTP ${response.status}`)
+      const catalog = await response.json()
+      document.documentElement.lang = zh ? 'zh-CN' : 'en'
+      document.title = pick(catalog.title) || document.title
+      document.getElementById('title').textContent = pick(catalog.title)
+      document.getElementById('description').textContent = pick(catalog.description)
+      const grid = document.getElementById('plugins')
+      for (const plugin of catalog.plugins) {
+        const card = document.createElement('article')
+        const head = document.createElement('div')
+        head.className = 'head'
+        const icon = document.createElement('img')
+        icon.src = '.' + plugin.icon
+        icon.alt = ''
+        const heading = document.createElement('div')
+        heading.append(text('h2', pick(plugin.title)), text('div', plugin.name, 'name'))
+        head.append(icon, heading)
+        const meta = document.createElement('div')
+        meta.className = 'meta'
+        const version = plugin.versions?.[0]?.version || '?'
+        meta.append(text('span', `v${version}`, 'pill'), text('span', plugin.metadata?.category || 'plugin', 'pill'))
+        for (const label of plugin.metadata?.labels || []) meta.append(text('span', label, 'pill'))
+        const links = document.createElement('div')
+        links.className = 'links'
+        const repo = document.createElement('a')
+        repo.className = 'button'
+        repo.href = plugin.repository?.url || plugin.homepage
+        repo.textContent = 'GitHub'
+        const readme = document.createElement('a')
+        readme.className = 'button'
+        readme.href = plugin.homepage
+        readme.textContent = zh ? '使用说明' : 'Readme'
+        links.append(repo, readme)
+        card.append(head, text('p', pick(plugin.description), 'desc'), meta, links)
+        grid.append(card)
+      }
+    } catch (error) {
+      document.getElementById('plugins').replaceChildren(text('div', `加载索引失败：${error.message}`, 'empty'))
+    }
+  </script>
+</body>
+</html>
