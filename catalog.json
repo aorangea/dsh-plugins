@@ -8,8 +8,8 @@
     "zh": "Aorangea 的 DSH 插件"
   },
   "description": {
-    "en": "Independent plugins for DeepSeek Harness: approval guardrails, proxy and model maintenance, nested skills, session management, and desktop alerts.",
-    "zh": "Aorangea 为 DeepSeek Harness 编写的独立插件：审批校验、代理与模型维护、嵌套技能、会话管理以及桌面提醒。"
+    "en": "Independent plugins for DeepSeek Harness: approval guardrails, model maintenance, nested skills, session management, and desktop alerts.",
+    "zh": "Aorangea 为 DeepSeek Harness 编写的独立插件：审批校验、模型维护、嵌套技能、会话管理以及桌面提醒。"
   },
   "metadata": {
     "categories": {
@@ -55,12 +55,6 @@
         "title": {
           "en": "Windows",
           "zh": "Windows"
-        }
-      },
-      "proxy": {
-        "title": {
-          "en": "Proxy",
-          "zh": "代理"
         }
       },
       "models": {
@@ -122,21 +116,6 @@
       "category": "safety",
       "labels": ["approval", "chinese", "guardrails"],
       "keywords": ["approval", "justification", "sandbox", "question", "chinese", "locale", "审批", "授权", "中文", "校验"]
-    },
-    {
-      "repo": "dsh-clash-guard",
-      "title": {
-        "en": "Clash Guard",
-        "zh": "Clash 代理守护"
-      },
-      "description": {
-        "en": "Keeps Clash Verge's local mixed proxy port available while Windows DSH is running and only manages the Clash instance it launched.",
-        "zh": "在 Windows 上的 DSH 运行期间守护 Clash Verge 的本地混合代理端口，并在退出时只关闭自己启动的实例。"
-      },
-      "icon": "icons/dsh-clash-guard.svg",
-      "category": "operations",
-      "labels": ["windows", "proxy", "guardrails"],
-      "keywords": ["clash", "verge", "mihomo", "proxy", "port", "watchdog", "代理", "端口", "守护"]
     },
     {
       "repo": "dsh-model-sync",

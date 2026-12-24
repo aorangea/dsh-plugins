@@ -5,8 +5,8 @@
     "zh": "Aorangea 的 DSH 插件"
   },
   "description": {
-    "en": "Independent plugins for DeepSeek Harness: approval guardrails, proxy and model maintenance, nested skills, session management, and desktop alerts.",
-    "zh": "Aorangea 为 DeepSeek Harness 编写的独立插件：审批校验、代理与模型维护、嵌套技能、会话管理以及桌面提醒。"
+    "en": "Independent plugins for DeepSeek Harness: approval guardrails, model maintenance, nested skills, session management, and desktop alerts.",
+    "zh": "Aorangea 为 DeepSeek Harness 编写的独立插件：审批校验、模型维护、嵌套技能、会话管理以及桌面提醒。"
   },
   "metadata": {
     "categories": {
@@ -52,12 +52,6 @@
         "title": {
           "en": "Windows",
           "zh": "Windows"
-        }
-      },
-      "proxy": {
-        "title": {
-          "en": "Proxy",
-          "zh": "代理"
         }
       },
       "models": {
@@ -149,56 +143,6 @@
             "type": "git",
             "url": "https://github.com/aorangea/dsh-approval-zh-gate.git",
             "commit": "41781195579a1ca53bb03fc45b3c95fc4d8c37bb"
-          },
-          "engines": {
-            "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
-          }
-        }
-      ]
-    },
-    {
-      "name": "dsh-clash-guard",
-      "title": {
-        "en": "Clash Guard",
-        "zh": "Clash 代理守护"
-      },
-      "description": {
-        "en": "Keeps Clash Verge's local mixed proxy port available while Windows DSH is running and only manages the Clash instance it launched.",
-        "zh": "在 Windows 上的 DSH 运行期间守护 Clash Verge 的本地混合代理端口，并在退出时只关闭自己启动的实例。"
-      },
-      "icon": "icons/dsh-clash-guard.svg",
-      "author": "aorangea",
-      "homepage": "https://github.com/aorangea/dsh-clash-guard#readme",
-      "repository": {
-        "url": "https://github.com/aorangea/dsh-clash-guard"
-      },
-      "metadata": {
-        "category": "operations",
-        "keywords": [
-          "clash",
-          "verge",
-          "mihomo",
-          "proxy",
-          "port",
-          "watchdog",
-          "代理",
-          "端口",
-          "守护"
-        ],
-        "labels": [
-          "windows",
-          "proxy",
-          "guardrails"
-        ]
-      },
-      "versions": [
-        {
-          "version": "1.0.0",
-          "publishTimestamp": 1798124999,
-          "source": {
-            "type": "git",
-            "url": "https://github.com/aorangea/dsh-clash-guard.git",
-            "commit": "ccc79d055313183aebd542fd2fe1574832914067"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
