@@ -1,16 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Desktop notifications and blink alerts">
+<svg xmlns="http://www.w3.org/2000/svg" width="36" height="36" viewBox="0 0 36 36" role="img" aria-label="通知与闪烁提醒">
   <defs>
-    <linearGradient id="sound-bg" x1="8" y1="6" x2="56" y2="58" gradientUnits="userSpaceOnUse">
+    <linearGradient id="nt-wave" x1="6" y1="9" x2="31" y2="28" gradientUnits="userSpaceOnUse">
       <stop offset="0" stop-color="#fb923c"/>
-      <stop offset="1" stop-color="#e11d48"/>
-    </linearGradient>
-    <linearGradient id="sound-bg-deep" x1="8" y1="6" x2="48" y2="58" gradientUnits="userSpaceOnUse">
-      <stop offset="0" stop-color="#2a1a24"/>
-      <stop offset="1" stop-color="#160e1a"/>
+      <stop offset="1" stop-color="#f43f5e"/>
     </linearGradient>
   </defs>
-  <rect x="4" y="4" width="56" height="56" rx="14" fill="url(#sound-bg-deep)"/>
-  <path d="M14 25h8a2 2 0 0 0 1.5-.7L32 16.5a1.5 1.5 0 0 1 2.6 1V46.5a1.5 1.5 0 0 1-2.6 1l-8.5-7.8a2 2 0 0 0-1.5-.7h-8a2 2 0 0 1-2-2V27a2 2 0 0 1 2-2z" fill="#fff7ed"/>
-  <path d="M42 24.5a11 11 0 0 1 0 15M46.5 20a17.5 17.5 0 0 1 0 24" fill="none" stroke="url(#sound-bg)" stroke-width="3.6" stroke-linecap="round"/>
-  <path d="m45.5 9.5 1.5 4 4 1.5-4 1.5-1.5 4-1.5-4-4-1.5 4-1.5z" fill="#fde68a"/>
+  <path d="M7.5 14.3h4.2l5.7-4.9a1.3 1.3 0 0 1 2.1 1v15.2a1.3 1.3 0 0 1-2.1 1l-5.7-4.9H7.5a2 2 0 0 1-2-2v-3.4a2 2 0 0 1 2-2Z" fill="url(#nt-wave)"/>
+  <path d="M23 14.8a5 5 0 0 1 0 6.4M26.7 11.6a9.4 9.4 0 0 1 0 12.8" fill="none" stroke="url(#nt-wave)" stroke-width="2.5" stroke-linecap="round"/>
 </svg>

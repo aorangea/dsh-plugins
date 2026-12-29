@@ -137,12 +137,12 @@
       },
       "versions": [
         {
-          "version": "0.1.0",
-          "publishTimestamp": 1798124999,
+          "version": "0.1.1",
+          "publishTimestamp": 1798556604,
           "source": {
             "type": "git",
             "url": "https://github.com/aorangea/dsh-approval-zh-gate.git",
-            "commit": "41781195579a1ca53bb03fc45b3c95fc4d8c37bb"
+            "commit": "632e2e2ea20b4262e394eabc1a20fc2ee4cb25a5"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
@@ -184,12 +184,12 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1798124999,
+          "version": "1.0.1",
+          "publishTimestamp": 1798556607,
           "source": {
             "type": "git",
             "url": "https://github.com/aorangea/dsh-model-sync.git",
-            "commit": "6681de23528e670a0a63408c1a17eeaefc8bb2dc"
+            "commit": "89f91a28287545f816d5de21144606463f414a30"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
@@ -231,12 +231,12 @@
       },
       "versions": [
         {
-          "version": "1.1.1",
-          "publishTimestamp": 1798555369,
+          "version": "1.1.2",
+          "publishTimestamp": 1798556611,
           "source": {
             "type": "git",
             "url": "https://github.com/aorangea/dsh-nested-skills.git",
-            "commit": "90acd5ad38a9c8d89a937f90fb04eafcb5170f8f"
+            "commit": "4de2167df5cc7497479e3875a3861dd39094676d"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
@@ -285,12 +285,12 @@
       },
       "versions": [
         {
-          "version": "1.2.0",
-          "publishTimestamp": 1798212346,
+          "version": "1.2.1",
+          "publishTimestamp": 1798556614,
           "source": {
             "type": "git",
             "url": "https://github.com/aorangea/dsh-session-manager.git",
-            "commit": "9a5bcbcd7fe885a3f4518de294492693bc5d2e8e"
+            "commit": "5fadc517c679c411ae710ab7dbdd0aad0719a69e"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
@@ -346,12 +346,12 @@
       },
       "versions": [
         {
-          "version": "0.6.0",
-          "publishTimestamp": 1798210946,
+          "version": "0.6.1",
+          "publishTimestamp": 1798556617,
           "source": {
             "type": "git",
             "url": "https://github.com/aorangea/dsh-notifications.git",
-            "commit": "60da9c86431c86a9a3acd66ddc43229e004b6a52"
+            "commit": "bc26b776d55b477b9a5f9add0354e6f8a5796ee0"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
