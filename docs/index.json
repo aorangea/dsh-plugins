@@ -231,12 +231,12 @@
       },
       "versions": [
         {
-          "version": "1.0.0",
-          "publishTimestamp": 1798124987,
+          "version": "1.1.1",
+          "publishTimestamp": 1798555369,
           "source": {
             "type": "git",
             "url": "https://github.com/aorangea/dsh-nested-skills.git",
-            "commit": "0bda10eff163dd8afd8f9d04d7da291c321eafd1"
+            "commit": "90acd5ad38a9c8d89a937f90fb04eafcb5170f8f"
           },
           "engines": {
             "dsh": ">=0.3.0-rc.5 <0.4.0-0 || >=0.4.0-alpha.1 <0.5.0-0"
